@@ -3,6 +3,8 @@ name = "unixagent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.14"
 dependencies = [
     "langchain>=1.2.13",
